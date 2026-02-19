@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+         <title>Security Wanted for Froggy Palace</title>
+         <meta charset="utf-8">
+         <link rel="stylesheet" href="./style.css">
+    </head>
+<body>
+<form method="post" action="https://script.google.com/macros/s/AKfycbz6cewkwC6P68-qotOokhBb_v1Zxr3aozRItX-rFramd4p_7R3XzwHLj7o1mN-6Okez/exec">
+          
+          <div>
+          <h1 class="header">Hiring Positions at Froggy Palace</h1>
+          <p>Deep within an emerald marsh, where mist dances above the water and fireflies glow like tiny lanterns, lies the Frog Kingdom. Built upon floating lily pads and woven reeds, the kingdom rises gracefully from the heart of the swamp, its grand palace shimmering with dewdrops each morning.
+            At its center rules a wise and gentle <span id="special">Frog King,</span> crowned in golden reeds and seated upon a throne carved from ancient river stone. The royal court gathers beneath arching willow trees, where dragonflies hum like royal trumpets and turtles serve as honored guardians of the gates.
+            The citizens of the Frog Kingdom are lively and proud—skilled jumpers, talented singers, and expert builders of bridges made from vines and moss. Festivals are held on warm summer nights, when frogs of every pond gather to share stories, music, and spectacular synchronized leaps beneath the moonlight.
+            In this magical realm, harmony with nature is the greatest treasure. The waters are protected, the reeds are respected, and every small creature has a place in the grand, echoing chorus of the swamp.
+          </p>
+        </div>
+          <h2 class="header">Positions Available</h2>
+          <ul>
+            <span> <!--says there's an issue with span being a child of ul. not sure how or why to fix this-->
+            <li>Security Guard</li>
+            <li>Receptionist</li>
+            <li>Chef</li>
+            </span>
+          </ul>
+          <img src="./castle.jpg" height="550" width="550" alt="a froggy castle">
+  
+          <div>
+            <label for ="firstlasttextbox">First and Last Name</label>
+            <input id="firstlasttextbox" class="input" name="name" type="text" placeholder="Enter your full name here">
+          </div>
+          
+          <div>
+            Years of experience
+            <label for="beginnerradio">0-1</label>
+            <input id="beginnerradio" class="input" type="radio" name="yearsExperience" value="beginner">
+            
+            <label for="intermediateradio">1-5</label>
+            <input id="intermediateradio" class="input" type="radio" name="yearsExperience" value="intermediate">
+            
+            <label for="experiencedradio">5+</label>
+            <input id="experiencedradio" class="input" type="radio" name="yearsExperience" value="experienced">
+          </div>
+
+          <div>
+            <label for="age">Age</label>
+            <input type="number" class="input" id="age" name="age">
+          </div>
+
+          <div>
+            <label for="priorexperience">Prior Experience</label>
+            <input type="checkbox" class="input" id="priorexperience" name="priorexperience">
+          </div>
+
+          <div>
+            <label for="shiftSelect">Preferred shift scheduling</label>
+
+            <select id="shiftSelect" class="input" name="shifttype">
+                <option value="nightshift">Night Shift</option>
+                <option value="dayshift">Day Shift</option>
+
+            </select>
+          </div>
+          
+          <div>
+            <label for ="positiontextbox">Desired Position</label>
+            <input id="positiontextbox" name="position" type="text" placeholder="enter your desired job position">
+          </div>
+          <button type="submit">
+          Send Application
+          </button>
+        </form>
+    </body>

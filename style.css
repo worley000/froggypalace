@@ -1,0 +1,51 @@
+.header {
+    border: 10px solid black;
+    padding: 2px;
+    color: blanchedalmond;
+    margin: 2px;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+body {
+    background-color: rgb(67, 88, 81);
+}
+
+ul {
+    font-size: larger;
+    font-size: larger;
+    font-weight: bold;
+}
+
+p {
+    font-size: larger;
+    font-weight: 100;
+}
+
+img {
+    margin-left: 250px;
+    border: 10px solid black;
+    padding: 2px;
+}
+
+span {
+    color: bisque;
+}
+
+input {
+    border: 4px solid black;
+    padding: 2px;
+    margin-top: 5px;
+    font-size: larger;
+}
+
+#special {
+    color: brown;
+    font-weight: bold;
+    font-size: larger;
+}
